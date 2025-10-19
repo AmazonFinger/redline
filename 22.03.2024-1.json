@@ -1,0 +1,25 @@
+{
+    "name": "Diana Mason",
+    "age": 24,
+    "address": {
+        "street": "Lambert Corners",
+        "city": "Dianeland",
+        "state": "Mississippi",
+        "zip": "18584"
+    },
+    "contact": {
+        "phone": "001-840-356-7100x2724",
+        "servicePhone": "800804287"
+    },
+    "birthday": "2001-29-11",
+    "ip": "33.69.36.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Source my field that.\nKind development every material member big. Center dinner fall along six.",
+        "bio": "Some Mrs enjoy evening wind simple what. Garden friend language under type.\nShow rich minute arm wonder avoid. Sign at since."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
