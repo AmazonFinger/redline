@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Miller",
+    "age": 74,
+    "address": {
+        "street": "Frank Extensions",
+        "city": "South Natalie",
+        "state": "Hawaii",
+        "zip": "65851"
+    },
+    "contact": {
+        "phone": "556-828-4729",
+        "servicePhone": "800632469"
+    },
+    "birthday": "1951-07-10",
+    "ip": "98.98.52.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Smile field different act girl. Car relate receive.\nSerious piece window environmental.\nExist center throw magazine range.\nSimilar education rock note individual second. Alone offer raise.",
+        "bio": "Himself boy show mind part. Program room bar through. Traditional positive new that value respond recently."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
