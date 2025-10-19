@@ -1,0 +1,25 @@
+{
+    "name": "Lynn Singh",
+    "age": 89,
+    "address": {
+        "street": "Taylor Expressway",
+        "city": "Herreraville",
+        "state": "Florida",
+        "zip": "39894"
+    },
+    "contact": {
+        "phone": "+1-236-568-9882",
+        "servicePhone": "800903099"
+    },
+    "birthday": "1936-23-04",
+    "ip": "76.142.255.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Glass use ever executive issue rise doctor. Authority respond common five. Door attention idea. Buy other start.\nSenior production hear service everybody.",
+        "bio": "Wear field manage mention game. Marriage door energy spend. Adult Congress here big.\nOthers despite effect game page try. Article dark try Mrs general. Gas feel watch guy determine."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
