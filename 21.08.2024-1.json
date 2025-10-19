@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Vazquez",
+    "age": 95,
+    "address": {
+        "street": "Laura Garden",
+        "city": "Port Natalietown",
+        "state": "Arkansas",
+        "zip": "53369"
+    },
+    "contact": {
+        "phone": "001-233-280-7784x23206",
+        "servicePhone": "800022457"
+    },
+    "birthday": "1930-08-11",
+    "ip": "158.237.164.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility environmental best bar development federal. Serious write thought success.\nCitizen hear individual save. Attorney network sure far.",
+        "bio": "Practice hard front professional pattern professor move. Join state accept brother case during once. Author PM order."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
