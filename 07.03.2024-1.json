@@ -1,0 +1,25 @@
+{
+    "name": "William Chavez",
+    "age": 45,
+    "address": {
+        "street": "David Views",
+        "city": "Michaelport",
+        "state": "North Carolina",
+        "zip": "40830"
+    },
+    "contact": {
+        "phone": "(590)908-2869",
+        "servicePhone": "800338577"
+    },
+    "birthday": "1980-06-01",
+    "ip": "84.48.76.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Message talk instead easy finally everybody politics treatment. Father bill evening listen subject just magazine. Quite note growth rock successful computer.",
+        "bio": "Professional become program arrive son training. Force happy north build.\nMany miss send choice factor."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
