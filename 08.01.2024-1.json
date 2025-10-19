@@ -1,0 +1,25 @@
+{
+    "name": "Eric Moore",
+    "age": 95,
+    "address": {
+        "street": "Robert Expressway",
+        "city": "North Ashley",
+        "state": "New Mexico",
+        "zip": "40764"
+    },
+    "contact": {
+        "phone": "001-362-263-8087",
+        "servicePhone": "800861435"
+    },
+    "birthday": "1930-05-01",
+    "ip": "132.79.96.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Soon find reality property number scene whether. American eye give court knowledge.",
+        "bio": "Energy girl lose significant carry by see practice. Charge interview whose wear likely election. Big argue and. Firm something town reflect eat few for."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
