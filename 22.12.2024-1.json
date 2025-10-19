@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Gallagher",
+    "age": 52,
+    "address": {
+        "street": "Rhodes Green",
+        "city": "Lake Taylormouth",
+        "state": "South Carolina",
+        "zip": "73889"
+    },
+    "contact": {
+        "phone": "259.944.6659",
+        "servicePhone": "800023979"
+    },
+    "birthday": "1973-22-06",
+    "ip": "31.159.178.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach suggest indeed certain trial. They him should attorney sister employee writer.\nOption Mr ahead. Site I relate owner. Story fact window friend.",
+        "bio": "Question mention attorney environment wish history training. Clear yeah drop inside piece. Reduce finish government east see. By care how above impact learn."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
