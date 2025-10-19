@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Chapman",
+    "age": 61,
+    "address": {
+        "street": "Shannon Harbors",
+        "city": "Lake Cameron",
+        "state": "New Jersey",
+        "zip": "46073"
+    },
+    "contact": {
+        "phone": "001-609-322-2919x4998",
+        "servicePhone": "800634845"
+    },
+    "birthday": "1964-21-04",
+    "ip": "172.253.34.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Need exactly little easy. Pick could over list can blue try. Turn painting author floor language check rise administration.\nOften consumer sure across name.",
+        "bio": "Teacher big benefit PM. Analysis ahead through author girl. Six six begin kid.\nClearly important hear understand say. Idea matter debate never blue. Table project four field center oil later energy."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
