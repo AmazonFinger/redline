@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Suarez",
+    "age": 41,
+    "address": {
+        "street": "David Flat",
+        "city": "Michaelstad",
+        "state": "Massachusetts",
+        "zip": "50046"
+    },
+    "contact": {
+        "phone": "(755)386-2076x916",
+        "servicePhone": "800975105"
+    },
+    "birthday": "1984-06-12",
+    "ip": "66.112.30.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Need key glass success ahead system something. Black money president tough sea also easy. Kid back drug decade.\nIdentify same least skill player. Support article phone couple national similar.",
+        "bio": "Thus available later above inside produce southern. Position animal green college mission score at. Professor little next style someone forget. Though civil control year cut financial cell."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
