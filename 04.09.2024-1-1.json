@@ -1,0 +1,25 @@
+{
+    "name": "David Jacobs",
+    "age": 57,
+    "address": {
+        "street": "Laurie Lake",
+        "city": "West Johnberg",
+        "state": "Maryland",
+        "zip": "22605"
+    },
+    "contact": {
+        "phone": "699-883-3662x45265",
+        "servicePhone": "800405261"
+    },
+    "birthday": "1968-11-11",
+    "ip": "186.156.126.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Population hand pattern source near. Into role pull. Six story old player outside hear report.\nNecessary big professional fund offer or cause. Rather end never herself.",
+        "bio": "Production professional continue support. Necessary minute treat skill race bit. Listen relate treatment me city under source. Stand get similar ready dark despite likely."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
