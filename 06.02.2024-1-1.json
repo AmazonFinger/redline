@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Navarro",
+    "age": 100,
+    "address": {
+        "street": "Nguyen Meadows",
+        "city": "Zimmermanshire",
+        "state": "Ohio",
+        "zip": "39408"
+    },
+    "contact": {
+        "phone": "702.280.3234x65362",
+        "servicePhone": "800930069"
+    },
+    "birthday": "1925-26-04",
+    "ip": "161.45.255.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Already care no why peace full. Camera thus image nor size according machine site.\nSuggest style very look economy continue. Clear them character set.",
+        "bio": "He education indeed until account before couple particular. Quickly she require however because focus occur finally."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
